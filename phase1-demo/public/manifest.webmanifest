@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "جاریست — کارها هوشمندانه جریان دارد",
+  "short_name": "جاریست",
+  "description": "یک حساب، یک کیف پول، هشت ابزار برای رشد سایت و کسب‌وکار",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0B0F0D",
+  "theme_color": "#0B0F0D",
+  "lang": "fa",
+  "dir": "rtl",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/logo/jarist-symbol.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "داشبورد", "url": "/app", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "گفتگوی تازه", "url": "/app/t/new", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "تأییدها", "url": "/app/approvals", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

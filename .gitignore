@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# deps and build output
+node_modules/
+dist/
+backend/vendor/
+backend/storage/logs/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+
+# editor / os
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local artifacts
+.playwright-mcp/
+integrations/wp-test/data/
+tools/lighthouse/
+$out
+
+# runtime storage (keep seeded base assets only)
+backend/storage/app/tmp/
+backend/storage/app/private/
+backend/storage/app/public/brand-mockups/rendered/
+backend/storage/app/public/brand-mockups/test-*.png
+backend/storage/pail/

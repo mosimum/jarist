@@ -1,0 +1,5 @@
+﻿*
+!.gitignore
+!brand-mockups/
+!brand-mockups/base/
+!brand-mockups/base/*.jpg
